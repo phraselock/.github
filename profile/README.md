@@ -2,6 +2,8 @@
 
 PhraseLock is a full service password and credential wallet with self-hosted backend and private communication channel. It gives you the utmost control over your credentials and how to apply them.
 
+**Documentation with search:** [docs.phraselock.com](https://docs.phraselock.com)
+
 The server software you install between your smartphone and your computer is open source. The smartphone apps and the PC/Mac client are not; you find them at [phraselock.com/download](https://phraselock.com/download).
 
 
